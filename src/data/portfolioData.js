@@ -159,4 +159,21 @@ export const PROJECTS = [
     ],
     link: "https://momentum-blue-theta.vercel.app/",
   },
+  {
+    tag: "Full Stack",
+    title: "KeyClack Typewriter Inspired Typing Practice Platform",
+    desc: "Developed a full-stack typing practice platform inspired by the classic typewriter experience. Implemented interactive typing tests, real-time WPM and accuracy tracking, keyboard input handling, performance statistics, and a responsive user interface. Integrated JWT-based authentication and MongoDB to manage user accounts and typing progress.",
+    stack: [
+      "React",
+      "CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "MongoDB Atlas",
+      "Render",
+      "Vercel",
+    ],
+    link: "https://key-clack.vercel.app/",
+  },
 ];
